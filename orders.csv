@@ -1,0 +1,11 @@
+order_id,customer_id,order_date,status
+1001,1,2024-09-01,Delivered
+1002,2,2024-09-02,Delivered
+1003,3,2024-09-03,Cancelled
+1004,4,2024-09-04,Delivered
+1005,5,2024-09-05,Pending
+1006,6,2024-09-06,Delivered
+1007,7,2024-09-07,Delivered
+1008,8,2024-09-08,Cancelled
+1009,1,2024-09-09,Delivered
+1010,2,2024-09-10,Pending
