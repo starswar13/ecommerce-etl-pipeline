@@ -63,7 +63,8 @@ def check_invalid_total_amount(df):
 
 def get_rejected_records(df):
 
-    rejected_rows = df.filter(
+    # Identify invalid records
+    invalid_rows = df.filter(
         (df.quantity <= 0)
         | (df.price <= 0)
         | (~df.status.isin(["Delivered", "Pending", "Cancelled"]))
@@ -85,7 +86,9 @@ def get_rejected_records(df):
             | col("total_amount").isNull()
         )
     )
+
     duplicate_rows = df.exceptAll(df.dropDuplicates())
+
     rejected_rows = invalid_rows.union(duplicate_rows).dropDuplicates()
 
     return rejected_rows
