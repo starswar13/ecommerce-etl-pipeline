@@ -54,6 +54,7 @@ def main():
         logger.info(f"Invalid Quantities: {invalid_quantity}")
         logger.info(f"Invalid Prices: {invalid_price}")
         logger.info(f"Invalid Statuses: {invalid_status}")
+        logger.info(f"Invalid Total Amounts: {invalid_total_amount}")
         logger.info("=========================================")
 
         if (
